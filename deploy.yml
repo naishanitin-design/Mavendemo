@@ -1,0 +1,7 @@
+---
+- hosts: localhost
+  tasks:
+    - name: Deploy Artifact
+      copy:
+        src: target/MavenDemo-1.0-SNAPSHOT.jar
+        dest: C:/Deploy/
